@@ -11,6 +11,6 @@ func main() {
 		fmt.Println("Hello yoo its True")
 
 	} else {
-		fmt.Println("Heello try again man you might get thses")
+		fmt.Println("Heello try again man you might get theses")
 	}
 }
